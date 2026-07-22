@@ -1,0 +1,6 @@
+{
+  "name": "UDD Library Reservation System",
+  "description": "Academic library reservation and circulation system for Universidad de Dagupan (UDD) students and administrators, featuring custom seat scheduling, book catalogues, and status tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
